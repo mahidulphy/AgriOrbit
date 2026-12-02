@@ -23,9 +23,9 @@
       "lat_start_degrees": 20.55,
       "lat_end_degrees": 26.75
     },
-    "window_start": "2026-10-31",
-    "window_end": "2026-11-29",
-    "ingested_at": "2026-12-01T17:10:29.319393+00:00",
+    "window_start": "2026-11-01",
+    "window_end": "2026-11-30",
+    "ingested_at": "2026-12-02T22:32:50.752508+00:00",
     "districts_count": 64
   },
   "districtId": "bogura",
@@ -38,25 +38,21 @@
   "grid_lat_index": 1148,
   "grid_selection": "Nearest 0.1-degree IMERG cell centre; no area aggregation.",
   "gpm_30d_total_mm": 62.1,
-  "power_30d_total_mm": 90.0,
+  "power_30d_total_mm": 78.8,
   "power_30d_window": [
-    "2026-10-30",
-    "2026-11-28"
+    "2026-10-31",
+    "2026-11-29"
   ],
-  "difference_mm": -27.9,
-  "power_same_window_total_mm": 78.8,
+  "difference_mm": -16.7,
+  "power_same_window_total_mm": 71.4,
   "power_same_window_days": 29,
   "gpm_same_window_total_mm": 62.1,
-  "difference_same_window_mm": -16.7,
+  "difference_same_window_mm": -9.3,
   "extreme_rain_days_count": 0,
   "extreme_rain_threshold_mm": 50.0,
   "days_count": 30,
   "valid_days_count": 30,
   "daily_series": [
-    {
-      "date": "2026-10-31",
-      "precip_mm": 0.0
-    },
     {
       "date": "2026-11-01",
       "precip_mm": 0.88
@@ -171,6 +167,10 @@
     },
     {
       "date": "2026-11-29",
+      "precip_mm": 0.0
+    },
+    {
+      "date": "2026-11-30",
       "precip_mm": 0.0
     }
   ]

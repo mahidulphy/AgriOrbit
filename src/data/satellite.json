@@ -8,15 +8,15 @@
       "ndvi": "MOD13Q1.061",
       "lst": "MOD11A2.061"
     },
-    "generatedAt": "2026-12-01T17:06:00.336Z"
+    "generatedAt": "2026-12-02T22:28:54.790Z"
   },
   "dhaka": {
     "smap": null,
     "ndvi": {
-      "value": 0.58,
-      "periodStart": "2026-11-01",
+      "value": 0.42,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 31.4,
@@ -30,10 +30,10 @@
   "gazipur": {
     "smap": null,
     "ndvi": {
-      "value": 0.51,
-      "periodStart": "2026-11-01",
+      "value": 0.64,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.2,
@@ -47,10 +47,10 @@
   "narayanganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.52,
-      "periodStart": "2026-11-01",
+      "value": 0.04,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 31.6,
@@ -64,10 +64,10 @@
   "munshiganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.44,
-      "periodStart": "2026-11-01",
+      "value": 0.37,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27,
@@ -86,10 +86,10 @@
       "recentCount": 10
     },
     "ndvi": {
-      "value": 0.45,
-      "periodStart": "2026-11-01",
+      "value": 0.44,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.7,
@@ -108,10 +108,10 @@
       "recentCount": 11
     },
     "ndvi": {
-      "value": 0.63,
-      "periodStart": "2026-11-01",
+      "value": 0.59,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.9,
@@ -130,10 +130,10 @@
       "recentCount": 13
     },
     "ndvi": {
-      "value": 0.31,
-      "periodStart": "2026-11-01",
+      "value": 0.36,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30,
@@ -147,10 +147,10 @@
   "kishoreganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.7,
-      "periodStart": "2026-11-01",
+      "value": 0.6,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.2,
@@ -164,10 +164,10 @@
   "faridpur": {
     "smap": null,
     "ndvi": {
-      "value": 0.57,
-      "periodStart": "2026-11-01",
+      "value": 0.44,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.6,
@@ -181,10 +181,10 @@
   "rajbari": {
     "smap": null,
     "ndvi": {
-      "value": 0.66,
-      "periodStart": "2026-11-01",
+      "value": 0.62,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.4,
@@ -198,10 +198,10 @@
   "shariatpur": {
     "smap": null,
     "ndvi": {
-      "value": 0.7,
-      "periodStart": "2026-11-01",
+      "value": 0.54,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.3,
@@ -220,10 +220,10 @@
       "recentCount": 11
     },
     "ndvi": {
-      "value": 0.57,
-      "periodStart": "2026-11-01",
+      "value": 0.66,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.2,
@@ -243,10 +243,10 @@
       "flag": "possible_water_contamination"
     },
     "ndvi": {
-      "value": 0.57,
-      "periodStart": "2026-11-01",
+      "value": 0.53,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.2,
@@ -261,9 +261,9 @@
     "smap": null,
     "ndvi": {
       "value": 0.37,
-      "periodStart": "2026-11-01",
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.2,
@@ -277,10 +277,10 @@
   "coxsbazar": {
     "smap": null,
     "ndvi": {
-      "value": 0.57,
-      "periodStart": "2026-11-01",
+      "value": 0.58,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.5,
@@ -299,10 +299,10 @@
       "recentCount": 10
     },
     "ndvi": {
-      "value": 0.53,
-      "periodStart": "2026-11-01",
+      "value": 0.52,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.8,
@@ -316,10 +316,10 @@
   "chandpur": {
     "smap": null,
     "ndvi": {
-      "value": 0.44,
-      "periodStart": "2026-11-01",
+      "value": 0.53,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.4,
@@ -338,10 +338,10 @@
       "recentCount": 10
     },
     "ndvi": {
-      "value": 0.49,
-      "periodStart": "2026-11-01",
+      "value": 0.39,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.3,
@@ -360,10 +360,10 @@
       "recentCount": 8
     },
     "ndvi": {
-      "value": 0.4,
-      "periodStart": "2026-11-01",
+      "value": 0.49,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.7,
@@ -377,10 +377,10 @@
   "lakshmipur": {
     "smap": null,
     "ndvi": {
-      "value": 0.43,
-      "periodStart": "2026-11-01",
+      "value": 0.5,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.8,
@@ -394,10 +394,10 @@
   "brahmanbaria": {
     "smap": null,
     "ndvi": {
-      "value": 0.47,
-      "periodStart": "2026-11-01",
+      "value": 0.52,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.4,
@@ -411,10 +411,10 @@
   "rangamati": {
     "smap": null,
     "ndvi": {
-      "value": 0.08,
-      "periodStart": "2026-11-01",
+      "value": 0.67,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28,
@@ -433,10 +433,10 @@
       "recentCount": 12
     },
     "ndvi": {
-      "value": 0.76,
-      "periodStart": "2026-11-01",
+      "value": 0.77,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.3,
@@ -451,9 +451,9 @@
     "smap": null,
     "ndvi": {
       "value": 0.49,
-      "periodStart": "2026-11-01",
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.9,
@@ -468,9 +468,9 @@
     "smap": null,
     "ndvi": {
       "value": 0.48,
-      "periodStart": "2026-11-01",
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.7,
@@ -489,10 +489,10 @@
       "recentCount": 9
     },
     "ndvi": {
-      "value": 0.39,
-      "periodStart": "2026-11-01",
+      "value": 0.54,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.4,
@@ -506,10 +506,10 @@
   "pabna": {
     "smap": null,
     "ndvi": {
-      "value": 0.6,
-      "periodStart": "2026-11-01",
+      "value": 0.64,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.4,
@@ -523,10 +523,10 @@
   "sirajganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.59,
-      "periodStart": "2026-11-01",
+      "value": 0.44,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.5,
@@ -545,10 +545,10 @@
       "recentCount": 6
     },
     "ndvi": {
-      "value": 0.47,
-      "periodStart": "2026-11-01",
+      "value": 0.4,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.1,
@@ -567,10 +567,10 @@
       "recentCount": 3
     },
     "ndvi": {
-      "value": 0.5,
-      "periodStart": "2026-11-01",
+      "value": 0.64,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.3,
@@ -584,10 +584,10 @@
   "chapainawabganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.58,
-      "periodStart": "2026-11-01",
+      "value": 0.76,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.7,
@@ -601,10 +601,10 @@
   "joypurhat": {
     "smap": null,
     "ndvi": {
-      "value": 0.57,
-      "periodStart": "2026-11-01",
+      "value": 0.48,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.5,
@@ -618,10 +618,10 @@
   "khulna": {
     "smap": null,
     "ndvi": {
-      "value": 0.53,
-      "periodStart": "2026-11-01",
+      "value": 0.15,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.1,
@@ -640,10 +640,10 @@
       "recentCount": 9
     },
     "ndvi": {
-      "value": 0.75,
-      "periodStart": "2026-11-01",
+      "value": 0.27,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.3,
@@ -657,10 +657,10 @@
   "satkhira": {
     "smap": null,
     "ndvi": {
-      "value": 0.53,
-      "periodStart": "2026-11-01",
+      "value": 0.5,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.1,
@@ -674,10 +674,10 @@
   "bagerhat": {
     "smap": null,
     "ndvi": {
-      "value": 0.71,
-      "periodStart": "2026-11-01",
+      "value": 0.63,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.3,
@@ -691,10 +691,10 @@
   "kushtia": {
     "smap": null,
     "ndvi": {
-      "value": 0.68,
-      "periodStart": "2026-11-01",
+      "value": 0.51,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.4,
@@ -713,10 +713,10 @@
       "recentCount": 10
     },
     "ndvi": {
-      "value": 0.72,
-      "periodStart": "2026-11-01",
+      "value": 0.71,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.1,
@@ -735,10 +735,10 @@
       "recentCount": 11
     },
     "ndvi": {
-      "value": 0.54,
-      "periodStart": "2026-11-01",
+      "value": 0.49,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.6,
@@ -757,10 +757,10 @@
       "recentCount": 11
     },
     "ndvi": {
-      "value": 0.56,
-      "periodStart": "2026-11-01",
+      "value": 0.62,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29,
@@ -780,9 +780,9 @@
     },
     "ndvi": {
       "value": 0.75,
-      "periodStart": "2026-11-01",
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.3,
@@ -801,10 +801,10 @@
       "recentCount": 9
     },
     "ndvi": {
-      "value": 0.58,
-      "periodStart": "2026-11-01",
+      "value": 0.66,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29,
@@ -818,10 +818,10 @@
   "barishal": {
     "smap": null,
     "ndvi": {
-      "value": 0.65,
-      "periodStart": "2026-11-01",
+      "value": 0.5,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29,
@@ -835,10 +835,10 @@
   "patuakhali": {
     "smap": null,
     "ndvi": {
-      "value": 0.5,
-      "periodStart": "2026-11-01",
+      "value": 0.57,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.2,
@@ -852,10 +852,10 @@
   "bhola": {
     "smap": null,
     "ndvi": {
-      "value": 0.83,
-      "periodStart": "2026-11-01",
+      "value": 0.88,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.8,
@@ -869,10 +869,10 @@
   "pirojpur": {
     "smap": null,
     "ndvi": {
-      "value": 0.72,
-      "periodStart": "2026-11-01",
+      "value": 0.74,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.7,
@@ -891,10 +891,10 @@
       "recentCount": 9
     },
     "ndvi": {
-      "value": 0.47,
-      "periodStart": "2026-11-01",
+      "value": 0.49,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.3,
@@ -908,10 +908,10 @@
   "barguna": {
     "smap": null,
     "ndvi": {
-      "value": 0.63,
-      "periodStart": "2026-11-01",
+      "value": 0.42,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.2,
@@ -925,10 +925,10 @@
   "sylhet": {
     "smap": null,
     "ndvi": {
-      "value": 0.49,
-      "periodStart": "2026-11-01",
+      "value": 0.33,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 31,
@@ -947,10 +947,10 @@
       "recentCount": 9
     },
     "ndvi": {
-      "value": 0.66,
-      "periodStart": "2026-11-01",
+      "value": 0.55,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 28.8,
@@ -969,10 +969,10 @@
       "recentCount": 10
     },
     "ndvi": {
-      "value": 0.6,
-      "periodStart": "2026-11-01",
+      "value": 0.58,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29.6,
@@ -986,10 +986,10 @@
   "sunamganj": {
     "smap": null,
     "ndvi": {
-      "value": 0.3,
-      "periodStart": "2026-11-01",
+      "value": 0.52,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 29,
@@ -1008,10 +1008,10 @@
       "recentCount": 3
     },
     "ndvi": {
-      "value": 0.62,
-      "periodStart": "2026-11-01",
+      "value": 0.58,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 27.6,
