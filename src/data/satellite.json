@@ -8,15 +8,15 @@
       "ndvi": "MOD13Q1.061",
       "lst": "MOD11A2.061"
     },
-    "generatedAt": "2026-12-09T12:25:25.036Z"
+    "generatedAt": "2026-12-10T15:08:17.538Z"
   },
   "dhaka": {
     "smap": null,
     "ndvi": {
-      "value": 0.58,
-      "periodStart": "2026-11-01",
+      "value": 0.42,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 31.4,
