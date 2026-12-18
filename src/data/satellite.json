@@ -8,7 +8,7 @@
       "ndvi": "MOD13Q1.061",
       "lst": "MOD11A2.061"
     },
-    "generatedAt": "2026-12-17T06:56:09.871Z"
+    "generatedAt": "2026-12-18T06:19:46.788Z"
   },
   "dhaka": {
     "smap": null,
@@ -30,10 +30,10 @@
   "gazipur": {
     "smap": null,
     "ndvi": {
-      "value": 0.51,
-      "periodStart": "2026-11-01",
+      "value": 0.64,
+      "periodStart": "2026-11-09",
       "reliability": 0,
-      "source": "MOD13Q1"
+      "source": "MYD13Q1"
     },
     "lstDay": {
       "value": 30.2,
